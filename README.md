@@ -13,10 +13,13 @@ The dashboard was developed using the Sample Superstore sales dataset sourced fr
 Power BI (Data Modeling, DAX, Visualization)
 
 ## Key Capabilities
-Provides a consolidated view of overall sales performance across regions and product categories.
-Enables executives to monitor revenue trends and performance fluctuations over time.
-Supports quick identification of high-performing products and geographic markets.
-Enhances situational awareness to support strategic decision-making.
+- Provides a consolidated view of overall sales performance across regions and product categories.
+
+- Enables executives to monitor revenue trends and performance fluctuations over time.
+
+- Supports quick identification of high-performing products and geographic markets.
+
+- Enhances situational awareness to support strategic decision-making.
 
 ## Dashboard Preview
 <img width="1124" height="635" alt="image" src="https://github.com/user-attachments/assets/0878d60f-878c-46ec-ad99-541b0de3affe" />
