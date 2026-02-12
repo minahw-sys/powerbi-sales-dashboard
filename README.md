@@ -2,21 +2,21 @@
 
 ## Project Overview
 This project presents an executive-level sales performance dashboard built in Power BI to provide a consolidated view of revenue trends, regional performance, and product concentration.
-The analysis was conducted using publicly available sample data and developed as a portfolio project to demonstrate business intelligence and data visualization capabilities.
+
+The dashboard was developed using publicly available sample data as a portfolio project to demonstrate business intelligence and data visualization capabilities.
+
 
 ## Dataset
-The dashboard was developed using the Superstore sales dataset sourced from Kaggle, containing transactional order-level data across product categories, customers, and geographic regions.
+The dashboard was developed using the Sample Superstore sales dataset sourced from Kaggle, containing transactional order-level data across product categories, customers, and geographic regions.
 
 ## Tools Used
-- Power BI
-- DAX
-- Data Modeling & Visualization
+Power BI (Data Modeling, DAX, Visualization)
 
-## Key Capability
-- Provides a consolidated view of overall sales performance across regions and product categories.
-- Enables executives to monitor revenue trends and performance fluctuations over time.
-- Supports quick identification of high-performing products and geographic markets.
-- Facilitates top-level situational awareness for strategic decision-making.
+## Key Capabilities
+Provides a consolidated view of overall sales performance across regions and product categories.
+Enables executives to monitor revenue trends and performance fluctuations over time.
+Supports quick identification of high-performing products and geographic markets.
+Enhances situational awareness to support strategic decision-making.
 
 ## Dashboard Preview
 <img width="1124" height="635" alt="image" src="https://github.com/user-attachments/assets/0878d60f-878c-46ec-ad99-541b0de3affe" />
